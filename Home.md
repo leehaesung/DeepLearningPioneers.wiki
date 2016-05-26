@@ -40,3 +40,4 @@
   * [Linkedin](http://www.linkedin.com/in/yoshuabengio)
   * [GitHub](https://github.com/yoshua)
   
+***
