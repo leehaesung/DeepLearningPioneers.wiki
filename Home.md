@@ -42,5 +42,6 @@
   * [Linkedin](http://www.linkedin.com/in/yoshuabengio)
   * [Quora](https://www.quora.com/profile/Yoshua-Bengio)
   * [GitHub](https://github.com/yoshua)
+  * [Kaggle](https://www.kaggle.com/users/80855/yoshua-bengio)
   
 ***
