@@ -27,8 +27,8 @@
   * [Facebook](https://www.facebook.com/yann.lecun)
   * [Wikipedia](https://en.wikipedia.org/wiki/Yann_LeCun)
   * [Google Scholar](https://scholar.google.com/citations?user=WLN3QrAAAAAJ&hl=ko)
-  * [GitHub](https://github.com/ylecun)
   * [Linkedin](http://www.linkedin.com/in/yann-lecun-0b999)
+  * [GitHub](https://github.com/ylecun)
 
 ***
 
@@ -37,6 +37,6 @@
   * [Facebook](https://www.facebook.com/yoshua.bengio)
   * [Wikipedia](https://en.wikipedia.org/wiki/Yoshua_Bengio)
   * [Google Scholar](https://scholar.google.com/citations?user=kukA0LcAAAAJ&hl=ko)
-  * [GitHub](https://github.com/yoshua)
   * [Linkedin](http://www.linkedin.com/in/yoshuabengio)
+  * [GitHub](https://github.com/yoshua)
   
