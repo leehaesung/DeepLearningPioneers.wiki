@@ -16,6 +16,7 @@
 * **Andrew Ng**
   * [Profile & Publications](http://www.andrewng.org/)
   * [Facebook](https://www.facebook.com/andrew.ng.96)
+  * [Google+](https://plus.google.com/113710395888978478005/)
   * [Twitter](https://twitter.com/andrewyng)
   * [Wikipedia](https://en.wikipedia.org/wiki/Andrew_Ng)
   * [Google Scholar](https://scholar.google.com/citations?user=JgDKULMAAAAJ&hl=en)
@@ -26,6 +27,7 @@
 * **Yann LeCun**
   * [Profile & Publications](http://yann.lecun.com/)
   * [Facebook](https://www.facebook.com/yann.lecun)
+  * [Google+](https://plus.google.com/+YannLeCunPhD/)
   * [Twitter](https://twitter.com/ylecun)
   * [Wikipedia](https://en.wikipedia.org/wiki/Yann_LeCun)
   * [Google Scholar](https://scholar.google.com/citations?user=WLN3QrAAAAAJ&hl=ko)
@@ -37,6 +39,7 @@
 * **Yoshua Bengio**
   * [Profile & Publications](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)
   * [Facebook](https://www.facebook.com/yoshua.bengio)
+  * [Google+](https://plus.google.com/+YoshuaBengio/)
   * [Wikipedia](https://en.wikipedia.org/wiki/Yoshua_Bengio)
   * [Google Scholar](https://scholar.google.com/citations?user=kukA0LcAAAAJ&hl=ko)
   * [Linkedin](http://www.linkedin.com/in/yoshuabengio)
